@@ -1,0 +1,1 @@
+The 3.3 simple_regression_model_of forest_fire are deploye in github repo
